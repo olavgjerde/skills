@@ -1,8 +1,8 @@
 {
   "url": "https://gpsd.io/AIVDM.html",
   "doc_version": "1.58",
-  "page_last_updated": "2026-09-28 02:51:56 UTC",
-  "html_sha256": "c1395e3c690256150478fa6dd4263bea6d0f93971eebaf8ac22ada607729426e",
+  "page_last_updated": "2026-12-06 23:22:51 UTC",
+  "html_sha256": "f6f17ceb4bd0c58be7177ba9e29c164e7f635b1e5b9ff65044f5c995cbc2a798",
   "converter": "pandoc 3.11",
   "headings": 77,
   "tables": 124
